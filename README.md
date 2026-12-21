@@ -1,4 +1,4 @@
-## Hi, I'm Shawn!👋
+<!-- ## Hi, I'm Shawn!👋
 
 <h3 align="center">I aspire to be a Software Engineer, Machine Learning Engineer, or Full-stack Developer! </h3>
 
@@ -150,4 +150,4 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+--> -->
