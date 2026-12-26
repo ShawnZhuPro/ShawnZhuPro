@@ -1,15 +1,23 @@
-<h1 align="center">Shawn Zhu</h1>
-
-<p align="center">
-  <samp>Statistics & Data Science @ UC Santa Barbara</samp>
-</p>
-
-<p align="center">
-  <samp>Quantitative Finance &nbsp; · &nbsp; Data Science</samp>
-</p>
+<div align="center">
 
 <br>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ShawnZhuPro&theme=transparent&hide_border=true&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=8B949E&dates=8B949E&stroke=21262D&currStreakNum=E6EDF3&sideNums=E6EDF3" alt="GitHub Stats" />
-</p>
+<h1>Shawn Zhu</h1>
+
+<samp>Statistics & Data Science @ UC Santa Barbara</samp>
+
+<br>
+<br>
+
+<samp>Quantitative Finance &nbsp; ✦ &nbsp; Data Science</samp>
+
+<br>
+<br>
+<br>
+
+<img src="https://streak-stats.demolab.com?user=ShawnZhuPro&background=0D1117&hide_border=true&border_radius=16&stroke=21262D&ring=00E5FF&fire=00E5FF&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=00E5FF&sideLabels=8B949E&dates=64748B&excludeDaysLabel=64748B&card_width=550" alt="GitHub Activity" />
+
+<br>
+<br>
+
+</div>
