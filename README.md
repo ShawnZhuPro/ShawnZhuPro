@@ -9,15 +9,13 @@
 <br>
 <br>
 
-<samp>Quantitative Finance &nbsp; ✦ &nbsp; Data Science</samp>
+<samp>Quantitative Finance &nbsp; · &nbsp; Data Science</samp>
 
 <br>
 <br>
-<br>
 
-<img src="https://streak-stats.demolab.com?user=ShawnZhuPro&background=0D1117&hide_border=true&border_radius=16&stroke=21262D&ring=00E5FF&fire=00E5FF&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=00E5FF&sideLabels=8B949E&dates=64748B&excludeDaysLabel=64748B&card_width=550" alt="GitHub Activity" />
+<img src="https://streak-stats.demolab.com?user=ShawnZhuPro&mode=weekly&background=0D1117&hide_border=true&border_radius=16&stroke=21262D&ring=A78BFA&fire=818CF8&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=A78BFA&sideLabels=9CA3AF&dates=6B7280&card_width=550" alt="Weekly GitHub Statistics" />
 
-<br>
 <br>
 
 </div>
